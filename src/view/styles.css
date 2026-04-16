@@ -1,0 +1,10 @@
+.root{
+    -fx-background-color: #6889b2FF;
+    -fx-font-family: "Segoe UI";
+}
+
+.text-field{
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-alignment: center;
+}
