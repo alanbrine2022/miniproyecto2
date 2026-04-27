@@ -1,10 +1,34 @@
-.root{
-    -fx-background-color: #6889b2FF;
+.root {
+    -fx-background-color: #eaf0fb;
     -fx-font-family: "Segoe UI";
 }
 
-.text-field{
-    -fx-font-size: 28px;
+.button {
+    -fx-background-color: #2980b9;
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
     -fx-font-weight: bold;
-    -fx-alignment: center;
+    -fx-background-radius: 6;
+    -fx-padding: 8 18 8 18;
+    -fx-cursor: hand;
+}
+.button:hover {
+    -fx-background-color: #1a6fa0;
+}
+.button:pressed {
+    -fx-background-color: #145880;
+}
+
+.label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #2c3e50;
+}
+
+.progress-bar .bar {
+    -fx-background-color: #27ae60;
+    -fx-background-radius: 4;
+}
+.progress-bar .track {
+    -fx-background-color: #bdc3c7;
+    -fx-background-radius: 4;
 }

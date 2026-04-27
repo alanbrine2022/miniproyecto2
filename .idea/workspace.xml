@@ -4,7 +4,28 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="ea103366-2390-401d-8877-a5d0fd9f6079" name="Changes" comment="" />
+    <list default="true" id="ea103366-2390-401d-8877-a5d0fd9f6079" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Sudoku/controller/GameController.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Sudoku/controller/GameController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Sudoku/model/game/Game.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Sudoku/model/game/Game.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Sudoku/model/game/IGame.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Sudoku/model/game/IGame.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Sudoku/model/sudoku/ISudoku.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Sudoku/model/sudoku/ISudoku.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Sudoku/model/sudoku/Sudoku.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Sudoku/model/sudoku/Sudoku.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Sudoku/model/validator/IValidator.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Sudoku/model/validator/IValidator.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Sudoku/model/validator/Validator.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Sudoku/model/validator/Validator.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Sudoku/view/GameStage.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Sudoku/view/GameStage.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Sudoku/view/Interface.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Sudoku/view/Interface.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/controller/GameController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/controller/GameController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/model/game/Game.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/model/game/Game.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/model/game/IGame.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/model/game/IGame.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/model/sudoku/ISudoku.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/model/sudoku/ISudoku.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/model/sudoku/Sudoku.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/model/sudoku/Sudoku.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/model/validator/IValidator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/model/validator/IValidator.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/model/validator/Validator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/model/validator/Validator.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/view/GameStage.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/view/GameStage.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/view/Interface.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/view/Interface.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/view/styles.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/view/styles.css" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -18,10 +39,22 @@
       </list>
     </option>
   </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitSEFilterConfiguration">
+    <file-type-list>
+      <filtered-out-file-type name="LOCAL_BRANCH" />
+      <filtered-out-file-type name="REMOTE_BRANCH" />
+      <filtered-out-file-type name="TAG" />
+      <filtered-out-file-type name="COMMIT_BY_MESSAGE" />
+    </file-type-list>
+  </component>
   <component name="MarkdownSettingsMigration">
     <option name="stateVersion" value="1" />
   </component>
   <component name="ProjectId" id="3BqrKzRJ1QRRrjYFlGriLvaslrf" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -35,6 +68,7 @@
     <property name="node.js.detected.package.tslint" value="true" />
     <property name="node.js.selected.package.eslint" value="(autodetect)" />
     <property name="node.js.selected.package.tslint" value="(autodetect)" />
+    <property name="nodejs_package_manager_path" value="npm" />
     <property name="project.structure.last.edited" value="Libraries" />
     <property name="project.structure.proportion" value="0.15" />
     <property name="project.structure.side.proportion" value="0.2" />
@@ -71,7 +105,12 @@
       <workItem from="1775846787189" duration="3138000" />
       <workItem from="1776004624677" duration="2664000" />
       <workItem from="1776090739963" duration="2104000" />
-      <workItem from="1776350027398" duration="1445000" />
+      <workItem from="1776350027398" duration="7315000" />
+      <workItem from="1776687185409" duration="3123000" />
+      <workItem from="1776696483027" duration="797000" />
+      <workItem from="1777071380940" duration="125000" />
+      <workItem from="1777119142266" duration="5476000" />
+      <workItem from="1777211059935" duration="6257000" />
     </task>
     <servers />
   </component>
